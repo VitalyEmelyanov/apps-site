@@ -9,3 +9,5 @@ ul.apps{list-style:none;padding:0}ul.apps li{border-top:1px solid var(--line);pa
 header.hero{display:flex;gap:16px;align-items:center;margin-bottom:16px}header.hero img{width:72px;height:72px;border-radius:16px;flex:none}header.hero p{margin:0}
 .note{background:var(--soft);border-radius:12px;padding:12px 16px;margin:24px 0}
 footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;font-size:15px}footer a{margin-right:16px}
+ul.apps li.app{display:flex;gap:16px;align-items:flex-start}ul.apps li.app img{width:64px;height:64px;border-radius:14px;flex:none}
+a.store{display:inline-block;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600;padding:10px 20px;border-radius:999px}a.store:hover{opacity:.85}
